@@ -5,7 +5,7 @@ const app = express();
 app.use(express.json());
 
 // ✅ Direct MongoDB connection (replace with your credentials)
-const MONGO_URL = 'mongodb+srv://naikgirish733:girish@cluster0.0ynfv.mongodb.net/';
+const MONGO_URL = '  ';
 
 // ✅ Connect to MongoDB
 mongoose.connect(MONGO_URL, {
@@ -122,4 +122,5 @@ app.get('/api/bookings/filter', async (req, res) => {
 
 // ✅ Start Server
 const PORT = 3000;
+
 app.listen(PORT, () => console.log('🚀 Server running on port ${PORT}'));
